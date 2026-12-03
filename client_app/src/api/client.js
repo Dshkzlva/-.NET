@@ -113,8 +113,7 @@ export const api = {
     });
   },
 
-  async getEnrollments(userId) {
-    try {
+  async getEnrollments(userId) { try {
       const [enrollments, catalog] = await Promise.all([
         apiFetch('/enrollments'), // Теперь это защищённый запрос!
         this.getFullCatalog()
@@ -192,3 +191,5 @@ function getMockSections() {
     schedules: [{ dayOfWeek: 'Вторник', startTime: '17:00:00', endTime: '18:30:00', facilityName: 'Зал №1' }]
   }));
 }
+
+
